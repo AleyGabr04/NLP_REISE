@@ -1,0 +1,4 @@
+matplotlib
+arabic-reshaper
+python-bidi
+nltk
